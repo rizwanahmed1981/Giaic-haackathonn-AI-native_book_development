@@ -95,6 +95,32 @@
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
 - **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
 
+## Constitution Alignment *(mandatory)*
+
+*This section ensures alignment with the project's Constitution. All features/chapters MUST adhere to these principles.*
+
+- **Content Quality & Pedagogy**:
+  - Chapter structure: Adhere to 11 required sections.
+  - Technical accuracy: Content MUST be accurate, progressive, and promote active learning.
+- **Technical Accuracy & Executability**:
+  - Code & Labs: MUST be runnable, error-free on Local (RTX GPU) and Cloud (Ether.ai) tracks.
+  - Versions: ROS2, Gazebo, Isaac Sim, Unity ML-Agents versions MUST be specified.
+  - Hardware/Safety: Requirements and warnings MUST be clearly stated.
+- **Maintainability & Modularity (Code Quality)**:
+  - Code: Minimal, complete, well-commented (WHY), appropriate error handling.
+  - Dependencies: All imports and installation commands MUST be listed.
+- **User Experience & Accessibility**:
+  - Tone: Friendly, conversational, encouraging mentor-like. Jargon explained on first use.
+  - Readability: Short sentences (avg. <25 words), visual breaks, active voice, concrete examples.
+  - Accessibility: Alt text for all images, language labels for code blocks, WCAG color contrast.
+- **RAG & Personalization Integration**:
+  - Content chunking: Semantic chunks with metadata (chapter_id, section_id, difficulty, topics).
+  - Embeddings: Generated for conceptual explanations, code, exercises, reflection questions.
+  - RAG Features: Context-aware Q&A, code search, selected text queries, prerequisite checks, exercise hints.
+  - Personalization: Content adapts based on user profiles.
+- **Localization & Translation**:
+  - Urdu translation: Pre-generated, preserving code blocks, transliterating technical terms, cultural adaptation.
+
 ### Key Entities *(include if feature involves data)*
 
 - **[Entity 1]**: [What it represents, key attributes without implementation]

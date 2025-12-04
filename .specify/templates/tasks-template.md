@@ -25,21 +25,32 @@ description: "Task list template for feature implementation"
 - **Mobile**: `api/src/`, `ios/src/` or `android/src/`
 - Paths shown below assume single project - adjust based on plan.md structure
 
-<!-- 
+## Constitution-Driven Task Considerations
+
+*This section outlines how the Constitution's principles MUST influence task generation for this project.*
+
+- **Content Quality & Pedagogy**: Tasks must ensure adherence to the 11-section chapter structure, technical accuracy, progressive content building, and active learning methodologies. This includes tasks for content review, objective verification, and pedagogical pattern application.
+- **Technical Accuracy & Executability**: Tasks must explicitly include steps for verifying code examples and lab instructions are runnable and error-free on both Local (RTX GPU) and Cloud (Ether.ai) tracks. Version specification for ROS2, Gazebo, Isaac Sim, and Unity ML-Agents, along with clear hardware requirements and safety warnings, MUST be integrated into relevant tasks.
+- **Maintainability & Modularity (Code Quality)**: Tasks related to code implementation MUST enforce minimal, complete, well-commented code (explaining WHY), and proper error handling. Tasks should include verification of exact file paths, listed dependencies, and installation commands, while actively avoiding over-engineering.
+- **User Experience & Accessibility**: Tasks MUST address writing style (friendly, conversational, mentor-like tone, short sentences, jargon explanation), visual breaks, active voice, and concrete examples. Specific tasks for alt text, code language labels, WCAG color contrast, and keyboard navigation MUST be included during UI/content review phases.
+- **RAG & Personalization Integration**: Tasks should include steps for semantic content chunking, metadata tagging (chapter_id, section_id, difficulty, topics), embedding generation, and testing RAG features (Q&A, code search, selected text queries, prerequisite checks, exercise hints). Personalization adaptation based on user profiles MUST be verifiable through specific tasks.
+- **Localization & Translation**: Tasks MUST cover the pre-generation of Urdu chapters, preservation of code blocks, transliteration of technical terms, cultural adaptation of examples, storage with language metadata, and implementation/testing of client-side language toggles.
+
+<!--
   ============================================================================
   IMPORTANT: The tasks below are SAMPLE TASKS for illustration purposes only.
-  
+
   The /sp.tasks command MUST replace these with actual tasks based on:
   - User stories from spec.md (with their priorities P1, P2, P3...)
   - Feature requirements from plan.md
   - Entities from data-model.md
   - Endpoints from contracts/
-  
+
   Tasks MUST be organized by user story so each story can be:
   - Implemented independently
   - Tested independently
   - Delivered as an MVP increment
-  
+
   DO NOT keep these sample tasks in the generated tasks.md file.
   ============================================================================
 -->
