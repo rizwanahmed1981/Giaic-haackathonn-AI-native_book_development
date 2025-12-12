@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -ExecutionPolicy Bypass -File .specify/scripts/powershell/check-prerequisites.ps1 -Json -RequireTasks -IncludeTasks)",
+      "SlashCommand(/sp.specify)",
+      "Bash(.specify/scripts/powershell/create-new-feature.ps1 -Json \"Create RAG assistant interface for Physical AI textbook frontend\" --number 1 --short-name \"rag-assistant\")",
+      "SlashCommand(/sp.plan)"
+    ]
+  }
+}
